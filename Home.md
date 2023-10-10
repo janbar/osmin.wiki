@@ -15,13 +15,25 @@ Make sure to download a map of your region. First run, the application prompts y
 → click <img src="https://github.com/janbar/osmin/blob/master/gui/images/navigation-menu.svg" width="20" height="20"> → Download Maps
 
 # Overview
+The main screen shows the base map and quick access buttons.
+<img src="Overview.svg" width="896" height="1024">
+At startup, the selected navigation mode does not follow your position. In this mode you can move the base map to search for a location visually.
 
 ## My Position
+Pressing <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/here.svg" width="20" height="20">, the base map will redrawn centered on My Position. 
+
 ## My Favorites
+Pressing <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/pin.svg" width="20" height="20"> will open the page of favorites locations.
+
 ## Search Place
+Pressing <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/search.svg" width="20" height="20"> will open the page to search for places.
 
 ## Navigator Mode and Status
-The selection mode (button) and the status (color) of the navigator is shaped by <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/location.svg" width="30" height="30"> on the bottom-right corner.
+The selection mode (button) and the status (color) of the navigator is shaped by <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/location.svg" width="20" height="20"> on the bottom-right corner.
+
+* <img src="location-nogps.jpg" width="20" height="20">  No GPS data, the position cannot be found
+* <img src="location-idle.jpg" width="20" height="20">  Navigation mode is disabled, the base map doesn't follow the change in position
+* <img src="location-follow.jpg" width="20" height="20">  Navigation mode is enabled, the change in position is followed
 
 ## Record My Track
 ### Start recording
