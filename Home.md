@@ -30,17 +30,29 @@ The selection mode (button) and the status (color) of the navigator is shaped by
 Stopping recording, the Tracker generates the GPX file of the tracked route.
 
 # Main Menu
-## Favorites
-Manage your favorite places.
-## Routing
-Set up a route.
-## Tracks
-Manage your tracks (format GPX).
-## Map Settings
-Configure the Map view.
-## Manage Maps
+
+[[Manage Favorites]]\
+To manage your favorite places.
+
+[[Routing]]\
+To set up a route.
+
+[[Tracks]]\
+To manage your tracks (format GPX).
+
+[[Map Settings]]\
+To configure the Map view.
+
+[[Manage Maps]]\
 Add, update or remove Maps.
-## Manage Voices
+
+[[Manage Voices]]\
 Add, enable or remove Voices.
-## General Settings
-Theme, Preferred Units and more.
+
+[[General Settings]]\
+To configure theme, preferred Units and more.
+
+# Advanced features
+
+# Application Design
+Brief about the design of the application. See [[Application Design]].
