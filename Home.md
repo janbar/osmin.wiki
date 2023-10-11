@@ -43,12 +43,6 @@ The selection mode (button) and the status (color) of the navigator is shaped by
 
 See page [[Navigation]] to know more about the Navigation Mode.
 
-## Record My Track
-### Start recording
-### Add a Mark (POI)
-### Stop recording
-Stopping recording, the Tracker generates the GPX file of the tracked route.
-
 # Main Menu
 
 [[Manage Favorites]]\
