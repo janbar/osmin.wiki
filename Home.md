@@ -21,7 +21,7 @@ At startup, the selected navigation mode does not follow your position. In this 
 
 ### Basic operation of the base map view
 * Use pointer or finger to move the basemap view.
-* Press and Hold a location on the base map to show the place informations
+* Press and Hold a location on the base map to show information and more
 * Press <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/location.svg" width="20" height="20"> to flip Navigation Mode
 * Press <img src="https://github.com/janbar/osmin/blob/master/gui/images/navigation-menu.svg" width="20" height="20"> to show more options
 
@@ -42,6 +42,10 @@ The selection mode (button) and the status (color) of the navigator is shaped by
 * <img src="location-follow.jpg" width="20" height="20">  Navigation mode is enabled, the change in position is followed
 
 See page [[Navigation]] to know more about the Navigation Mode.
+
+## Location Information
+By pressing and holding a location, Osmin shows infomation from the map database. Also you could route to the selected place, or add it as favorite.\
+<img src="Information.svg" width="448" height="512">\
 
 # Main Menu
 
