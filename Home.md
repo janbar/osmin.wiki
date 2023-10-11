@@ -22,6 +22,8 @@ At startup, the selected navigation mode does not follow your position. In this 
 ### Basic operation of the base map view
 * Use pointer or finger to move the basemap view.
 * Press and Hold a location on the base map to show the place informations
+* Press <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/location.svg" width="20" height="20"> to flip Navigation Mode
+* Press <img src="https://github.com/janbar/osmin/blob/master/gui/images/navigation-menu.svg" width="20" height="20"> to show more options
 
 ## My Position
 Pressing <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/here.svg" width="20" height="20">, the base map will redrawn centered on My Position. 
