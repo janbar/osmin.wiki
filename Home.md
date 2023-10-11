@@ -16,8 +16,12 @@ Make sure to download a map of your region. First run, the application prompts y
 
 # Overview
 The main screen shows the base map and quick access buttons.
-<img src="Overview.svg" width="896" height="1024">
-At startup, the selected navigation mode does not follow your position. In this mode you can move the base map to search for a location visually.
+<img src="Overview.svg" width="448" height="512">
+At startup, the selected navigation mode does not follow your position. In this mode you can move the base map to search for a location visually.\
+
+### Basic operation of the base map view
+* Use pointer or finger to move the basemap view.
+* Press and Hold a location on the base map to show the place informations
 
 ## My Position
 Pressing <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/here.svg" width="20" height="20">, the base map will redrawn centered on My Position. 
