@@ -41,7 +41,7 @@ The selection mode (button) and the status (color) of the navigator is shaped by
 * <img src="location-idle.jpg" width="20" height="20">  Navigation mode is disabled, the base map doesn't follow the change in position
 * <img src="location-follow.jpg" width="20" height="20">  Navigation mode is enabled, the change in position is followed
 
-See page [[Navigation]] to know more about the Navigation Mode.\
+See page [[Navigation]] to know more about the Navigation Mode.
 
 ## Record My Track
 ### Start recording
