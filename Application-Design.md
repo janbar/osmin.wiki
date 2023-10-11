@@ -10,45 +10,42 @@
 * event **compass_readingChanged** (float azimuth, float calibrationLevel)
 * event **compass_activeChanged** (bool active)
 * event **compass_dataRateChanged** (int dataRate)
-
-  // Geo position
-  SLOT(void position_setUpdateInterval(int interval));
-  SLOT(void position_setPreferredPositioningMethods(int methods));
-  SLOT(void position_startUpdates());
-  SLOT(void position_stopUpdates());
-  SIGNAL(position_positionUpdated(
+### Geo position
+* command **position_setUpdateInterval** (int interval)
+* command **position_setPreferredPositioningMethods** (int methods)
+* command **position_startUpdates** ()
+* command **position_stopUpdates** ()
+* event **position_positionUpdated** (
             bool positionValid,
             double latitude,
             double longitude,
             bool horizontalAccuracyValid,
             float horizontalAccuracy,
-            double altitude
-  ));
-  SIGNAL(position_activeChanged(bool active));
-  SIGNAL(position_updateIntervalChanged(int interval));
-  SIGNAL(position_preferredPositioningMethodsChanged(int methods));
+            double altitude)
+* event **position_activeChanged** (bool active)
+* event **position_updateIntervalChanged** (int interval)
+* event **position_preferredPositioningMethodsChanged** (int methods)
 
-  // Tracker
-  SLOT(void tracker_setRecording(const QString& filename));
-  SLOT(void tracker_startRecording());
-  SLOT(void tracker_stopRecording());
-  SLOT(void tracker_pinPosition());
-  SLOT(void tracker_markPosition(const QString& symbol, const QString& name, const QString& description));
-  SLOT(void tracker_resetData());
-  SIGNAL(tracker_resumeRecording());
-  SIGNAL(tracker_isRecordingChanged(bool recording));
-  SIGNAL(tracker_recordingChanged(const QString& filename));
-  SIGNAL(tracker_processingChanged(bool processing));
-  SIGNAL(tracker_positionRecorded(double lat, double lon));
-  SIGNAL(tracker_positionMarked(double lat, double lon, const QString& symbol, const QString& name));
-  SIGNAL(tracker_positionChanged(bool valid, double lat, double lon, double bearing));
-  SIGNAL(tracker_recordingFailed());
-  SIGNAL(tracker_dataChanged(
+### Tracker
+* command **tracker_setRecording** (string filename)
+* command **tracker_startRecording** ()
+* command **tracker_stopRecording** ()
+* command **tracker_pinPosition** ()
+* command **tracker_markPosition** (string symbol, string name, string description)
+* command **tracker_resetData** ()
+* event **tracker_resumeRecording** ()
+* event **tracker_isRecordingChanged** (bool recording)
+* event **tracker_recordingChanged** (string filename)
+* event **tracker_processingChanged** (bool processing)
+* event **tracker_positionRecorded** (double lat, double lon)
+* event **tracker_positionMarked** (double lat, double lon, string symbol, string name)
+* event **tracker_positionChanged** (bool valid, double lat, double lon, double bearing)
+* event **tracker_recordingFailed** ()
+* event **tracker_dataChanged** (
             double elevation,
             double currentSpeed,
             double distance,
             double duration,
             double ascent,
             double descent,
-            double maxSpeed
-  ));
+            double maxSpeed)
