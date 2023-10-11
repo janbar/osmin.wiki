@@ -15,7 +15,7 @@ Make sure to download a map of your region. First run, the application prompts y
 → click <img src="https://github.com/janbar/osmin/blob/master/gui/images/navigation-menu.svg" width="20" height="20"> → Download Maps
 
 # Overview
-The main screen shows the base map and quick access buttons.
+The main screen shows the base map and quick access buttons.\
 <img src="Overview.svg" width="448" height="512">\
 At startup, the selected navigation mode does not follow your position. In this mode you can move the base map to search for a location visually.\
 
@@ -40,6 +40,8 @@ The selection mode (button) and the status (color) of the navigator is shaped by
 * <img src="location-nogps.jpg" width="20" height="20">  No GPS data, the position cannot be found
 * <img src="location-idle.jpg" width="20" height="20">  Navigation mode is disabled, the base map doesn't follow the change in position
 * <img src="location-follow.jpg" width="20" height="20">  Navigation mode is enabled, the change in position is followed
+
+See page [[Navigation]] to know more about the Navigation Mode.\
 
 ## Record My Track
 ### Start recording
