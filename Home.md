@@ -46,6 +46,7 @@ See page [[Navigation]] to know more about the Navigation Mode.
 ## Location Information
 By pressing and holding a location, Osmin shows infomation from the map database. Also you could route to the selected place, or add it as favorite.\
 <img src="Information.svg" width="448" height="512">\
+See page [[Routing]] to set up a route.
 
 # Main Menu
 
