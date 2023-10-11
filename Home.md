@@ -66,7 +66,7 @@ Add, enable or remove Voices.
 [[General Settings]]\
 To configure theme, preferred Units and more.
 
-# Advanced features
+# Advanced Use
 
 # Application Design
 Brief about the design of the application. See [[Application Design]].
