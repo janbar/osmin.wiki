@@ -6,7 +6,7 @@
 * command **ping** ( string message )
 * event **pong** ( string message )
 
-### Compass sensor
+### Compass
 * command **compass_setActive** ( bool active )
 * command **compass_setDataRate** ( int dataRate )
 * event **compass_readingChanged** ( float azimuth, float calibrationLevel )
