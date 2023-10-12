@@ -12,7 +12,7 @@ This wiki is started by [magdesign](https://github.com/magdesign) and can be imp
 
 Make sure to download a map of your region. First run, the application prompts you to download a map. Note that after upgrading the app, it may be necessary to reload a new map version.
 
-→ click <img src="https://github.com/janbar/osmin/blob/master/gui/images/navigation-menu.svg" width="20" height="20"> → Download Maps
+→ Tap <img src="https://github.com/janbar/osmin/blob/master/gui/images/navigation-menu.svg" width="20" height="20"> → Download Maps
 
 # Overview
 The main screen shows the base map and quick access buttons.\
