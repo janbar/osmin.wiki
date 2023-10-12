@@ -22,17 +22,17 @@ At startup, the selected navigation mode does not follow your position. In this 
 ### Basic operation of the base map view
 * Use pointer or finger to move the basemap view.
 * Press and Hold a location on the base map to show information and more
-* Press <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/location.svg" width="20" height="20"> to flip Navigation Mode
-* Press <img src="https://github.com/janbar/osmin/blob/master/gui/images/navigation-menu.svg" width="20" height="20"> to show more options
+* Tap <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/location.svg" width="20" height="20"> to flip Navigation Mode
+* Tap <img src="https://github.com/janbar/osmin/blob/master/gui/images/navigation-menu.svg" width="20" height="20"> to show more options
 
 ## My Position
-Pressing <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/here.svg" width="20" height="20">, the base map will redrawn centered on My Position. 
+Tapping <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/here.svg" width="20" height="20">, the base map will redrawn centered on My Position. 
 
 ## My Favorites
-Pressing <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/pin.svg" width="20" height="20"> will open the page of favorites locations.
+Tapping <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/pin.svg" width="20" height="20"> will open the page of favorites locations.
 
 ## Search Place
-Pressing <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/search.svg" width="20" height="20"> will open the page to search for places.
+Tapping <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/search.svg" width="20" height="20"> will open the page to search for places.
 
 ## Navigator Mode and Status
 The selection mode (button) and the status (color) of the navigator is shaped by <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/location.svg" width="20" height="20"> on the bottom-right corner.
