@@ -9,4 +9,11 @@ Tap "Navigate" to start Routing. Else Close or Cancel the request.
 
 ### Finally Osmin activate the Routing mode 
 <img src="Routing3.svg" width="448" height="512">\
-Follow the steps. At any time you can cancel the routing.
+Follow the steps...\
+* Tapping on the base map, the quick access buttons are displayed for a short time
+* You can flip the Navigation mode to browse in the map
+* You can Press and Hold a place to show location information
+* You can zoom In/Out
+* At any time you can cancel the routing
+
+In routing mode, just like in Navigation mode, the **screen remains active**. To save battery, you need to flip the Navigation mode to allow the screen to go to sleep. 
