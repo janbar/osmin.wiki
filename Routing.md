@@ -3,11 +3,11 @@ The Routing page is available from the main menu, or tapping the button <img src
 <img src="Routing1.svg" width="448" height="512">\
 Confirm your selection by tapping the vehicle you plan to use.
 
-### Osmin compute and show the route steps
+### Osmin computes then shows you route steps
 <img src="Routing2.svg" width="448" height="512">\
 Tap "Navigate" to start Routing. Else Close or Cancel the request.
 
-### Finally Osmin activate the Routing mode 
+### Finally Osmin activates the Routing mode 
 <img src="Routing3.svg" width="448" height="512">\
 Follow the steps...
 * Tapping on the base map, the quick access buttons are displayed for a short time
