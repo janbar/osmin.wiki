@@ -1,1 +1,1 @@
-Osmin version 1.10.3
+Osmin 1.10.3
