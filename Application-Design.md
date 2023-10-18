@@ -30,6 +30,7 @@
 * event **position_preferredPositioningMethodsChanged** ( int methods )
 
 ### Tracker
+* command **tracker_setMagneticDip** ( double magneticDip )
 * command **tracker_setRecording** ( string filename )
 * command **tracker_startRecording**
 * command **tracker_stopRecording**
@@ -38,6 +39,7 @@
 * command **tracker_resetData**
 * event **tracker_resumeRecording**
 * event **tracker_isRecordingChanged** ( bool recording )
+* event **tracker_magneticDipChanged** ( double magneticDip )
 * event **tracker_recordingChanged** ( string filename )
 * event **tracker_processingChanged** ( bool processing )
 * event **tracker_positionRecorded** ( double lat, double lon )
