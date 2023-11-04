@@ -29,7 +29,7 @@ At startup, the selected navigation mode does not follow your position. In this 
 Tapping <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/here.svg" width="20" height="20">, the base map will redrawn centered on My Position. 
 
 ## My Favorites
-Tapping <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/pin.svg" width="20" height="20"> will open the page of favorites locations.
+Tapping <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/pin.svg" width="20" height="20"> will open the page of favorites places.
 
 ## Search Place
 Tapping <img src="https://github.com/janbar/osmin/blob/master/gui/images/trip/search.svg" width="20" height="20"> will open the page to search for places.
