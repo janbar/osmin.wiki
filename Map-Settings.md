@@ -9,4 +9,4 @@ Hill Shade rendering is an online feature. The tiles are therefore only availabl
 ## English names
 Show labels using the alternative langage, based on latin lettering. This option may not be available with some stylesheets. As an example, the "Standard" style handles this.
 ## Style Sheet
-Style provides various features. They can be disabled according to your preferences.
+Map data and colors vary depending on style selected. Also a style provides various features. They can be disabled according to your preferences.
