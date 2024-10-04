@@ -3,7 +3,7 @@ The Map Settings page is available from the main menu.
 <img src="MapSettings1.svg" width="448" height="512">
 
 ## Tiled
-The Tiled rendering displays the base map from the tiles generated in the cache. The labels therefore cannot be aligned to the azimuth. This rendering method might be less expensive for devices with older GPUs. Also choose this method if you do not want the labels to align with the azimuth.
+The Tiled rendering displays the base map from the tiles generated in the cache. The labels therefore cannot be aligned to the azimuth. **This rendering method improves battery life**, and is less expensive for devices with older GPUs. Also prefer this method if you don't care about the labels not being aligned with the azimuth.
 ## Hill Shade
 Hill Shade rendering is an online feature. The tiles are therefore only available if your device is connected to the network. In addition, to my knowledge, no provider offers this online service anymore. Unless you provide this service yourself, this feature is not usable.
 ## English names
