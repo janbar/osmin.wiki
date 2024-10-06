@@ -72,6 +72,7 @@ Add, enable or remove Voices.
 To configure theme, preferred Units and more.
 
 # Advanced Use
+None ! The application has been designed to be user friendly. All features are accessible without secret tricks.
 
 # Application Design
 Brief about the design of the application. See [[Application Design]].
